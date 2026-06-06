@@ -90,7 +90,7 @@ python scripts/layer_b_dedup_all.py \
 This runs MMseqs2 `easy-cluster` at 70% identity / 80% coverage on `hmmemit`
 consensus sequences across all active models. Review the cluster TSV before
 deprecating — low-nseq consensus sequences are degenerate and can cluster
-spuriously (see [hmm_library_curation.md](hmm_library_curation.md) for details).
+spuriously (see [[Library curation log|hmm_library_curation]] for details).
 
 ---
 
@@ -116,7 +116,7 @@ Calibration reports are stored in `hmm_library/_calibration/<name>/`:
 - `calibration_report.tsv` — per-sequence scores
 - `calibration_summary.txt` — TC/GA/NC derivation
 
-See [hmm_library_curation.md — MtrA/MtoA](hmm_library_curation.md#mtra--mtoa-disambiguation--calibrated-2026-05-23)
+See [[Library curation log — MtrA/MtoA|hmm_library_curation]]
 for the full calibration rationale.
 
 ---

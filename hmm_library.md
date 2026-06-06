@@ -111,7 +111,7 @@ When a model has no entry, the raw stem is used as the gene name.
 
 ## Deduplication layers
 
-See [hmm_library_curation.md](hmm_library_curation.md) for full decision log.
+See [[Library curation log|hmm_library_curation]] for full decision log.
 
 | Layer | Method | Deprecated |
 |-------|--------|-----------|
